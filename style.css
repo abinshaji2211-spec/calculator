@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+   background: #050230;
+background: linear-gradient(90deg, rgba(5, 2, 48, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+
+h1 {
+    color: #eb4700;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+button{
+color: #6712d6;
+background: #d3ed13;
+}
